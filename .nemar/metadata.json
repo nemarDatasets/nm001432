@@ -1,0 +1,143 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Deo, Darrel": {
+      "orcid": "0000-0002-1929-8383",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Willett, Francis": {
+      "orcid": "0000-0002-2652-8511",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Avansino, Donald": {
+      "orcid": "0000-0002-7974-0153",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Hochberg, Leigh": {
+      "orcid": "0000-0003-0261-2273",
+      "affiliations": [
+        {
+          "name": "Brown University",
+          "identifier": "https://ror.org/05gq02987",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Henderson, Jaimie": {
+      "orcid": "0000-0002-3276-2267",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Shenoy, Krishna": {
+      "orcid": "0000-0003-1534-9240",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.sn02v6xbb",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-024-51617-3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2023.04.21.537581",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001432",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001432",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data for: Brain control of bimanual movement enabled by recurrent neural networks",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "2.17 GB (53 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Intracortical recordings from a participant (sub-T5) in the BrainGate2 pilot clinical trial performing unimanual and bimanual dual-cursor control tasks. The dataset has 13 sessions (about 16 hours) of 192-channel Utah-array threshold crossings binned at 20 ms, with cursor and target kinematics and trial event timing. It supports research on brain-computer interfaces for bimanual movement using recurrent neural network decoders.",
+  "methods_description": "Threshold crossings (-3.5*RMS) were recorded from 192 channels of Utah arrays and binned at 20 ms (50 Hz). Dual-cursor and dual-target positions were stored as companion kinematic channels. Trial timing and effector conditions (unimanual right, unimanual left, bimanual) were recorded in event files. Original Dryad .mat session files were converted to BrainVision format.",
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "bimanual movement"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "recurrent neural network"
+    },
+    {
+      "term": "neuroprosthetics"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    }
+  ],
+  "source_hash": "2c759bea19520f653d2be94745e8f5e0bbcbc8cdd542745e4d756a4725411ade"
+}
