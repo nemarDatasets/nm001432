@@ -1,0 +1,21 @@
+{
+  "TaskName": "bimanual",
+  "TaskDescription": "Unimanual and bimanual dual-cursor delayed movement and closed-loop RNN control task by participant T5.",
+  "SamplingFrequency": 50.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "ThresholdCrossings": {
+      "ThresholdRms": -3.5,
+      "BinSizeMs": 20,
+      "Note": "Threshold crossings (-3.5*RMS) binned at 20 ms (50 Hz) as released in Dryad doi:10.5061/dryad.sn02v6xbb."
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 4918.6,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 192,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

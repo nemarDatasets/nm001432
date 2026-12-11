@@ -1,0 +1,33 @@
+{
+  "onset": {
+    "Description": "Trial start (delay onset) relative to recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Total trial duration (delay + movement period)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Movement effector condition",
+    "Levels": {
+      "bimanual": "Delayed-movement trial condition: Bi",
+      "unimanual_left": "Delayed-movement trial condition: UniL",
+      "unimanual_right": "Delayed-movement trial condition: UniR"
+    }
+  },
+  "go_cue_onset": {
+    "Description": "Timestamp of the go cue",
+    "Units": "s"
+  },
+  "delay_s": {
+    "Description": "Preparatory delay duration",
+    "Units": "s"
+  },
+  "move_s": {
+    "Description": "Movement execution duration",
+    "Units": "s"
+  },
+  "block_num": {
+    "Description": "Experimental block number"
+  }
+}

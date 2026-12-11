@@ -1,0 +1,42 @@
+{
+  "Name": "Data for: Brain control of bimanual movement enabled by recurrent neural networks",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "BrainGate2 Bimanual iBCI Processing Pipeline (Deo et al., 2024)",
+      "Description": "192-channel Utah-array threshold crossings (-3.5*RMS) binned at 20 ms (50 Hz) as released in Dryad doi:10.5061/dryad.sn02v6xbb."
+    },
+    {
+      "Name": "NEMAR BIDS-iEEG Converter",
+      "Version": "1.0.0"
+    }
+  ],
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Deo, Darrel",
+    "Willett, Francis",
+    "Avansino, Donald",
+    "Hochberg, Leigh",
+    "Henderson, Jaimie",
+    "Shenoy, Krishna"
+  ],
+  "EthicsApprovals": [
+    "This pilot clinical trial was approved under an Investigational Device Exemption (IDE) by the US Food and Drug Administration (Investigational Device Exemption #G090003). Permission was also granted by the Stanford University Institutional Review Board (protocol #20804) and the Mass General Brigham IRB (protocol #2009P000505)."
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.sn02v6xbb",
+    "https://doi.org/10.1038/s41598-024-51617-3",
+    "https://doi.org/10.1101/2023.04.21.537581",
+    "https://github.com/d-r-deo/bimanualBCI"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.sn02v6xbb",
+      "DOI": "10.5061/dryad.sn02v6xbb",
+      "Version": "7"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Deo et al. (2024), Scientific Reports (doi:10.1038/s41598-024-51617-3) and Dryad doi:10.5061/dryad.sn02v6xbb."
+}
