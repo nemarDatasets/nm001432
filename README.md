@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001432-blue)](https://doi.org/10.82901/nemar.nm001432)
+
 # Data for: Brain control of bimanual movement enabled by recurrent neural networks
 
 ## What this dataset is
